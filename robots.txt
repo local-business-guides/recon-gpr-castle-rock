@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/recon-gpr-castle-rock/sitemap.xml
+Sitemap: https://local-business-guides.github.io/recon-gpr-castle-rock/news-sitemap.xml

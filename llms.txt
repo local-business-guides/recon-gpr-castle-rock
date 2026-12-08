@@ -24,6 +24,9 @@
 - [Concrete Scanning Company Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-scanning-company-castle-rock/): Choose a Concrete Scanning Company Castle Rock crews can call to locate embedded items and mark safe zones. Contact Recon GPR in Castle Rock today.
 - [Concrete contractor Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-contractor-castle-rock/): A Concrete contractor Castle Rock crews can consult before drilling: Recon GPR maps embedded items and marks safe zones. Call today to discuss your site.
 
+## Newsroom
+- [Denver Area Crews Can Use Recon GPR’s New Concrete Scanning Resources](https://local-business-guides.github.io/recon-gpr-castle-rock/news/2026-12-08-denver-area-crews-can-use-recon-gpr-s-new-concrete/): Recon GPR has released a concrete scanning Denver guide, a YouTube video, a podcast episode and a SoundCloud audio version for crews planning concrete work. (2026-12-08)
+
 ## Pages
 - [Concrete Scanning Denver in Castle Rock, Colorado](https://local-business-guides.github.io/recon-gpr-castle-rock/): Get clear on what lies within the concrete before work starts, with on-site scanning support in Castle Rock. Call +1720-262-2311.
 - [About Recon GPR | Contact](https://local-business-guides.github.io/recon-gpr-castle-rock/about/): About Recon GPR, Castle Rock.
@@ -31,4 +34,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/recon-gpr-castle-rock/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/recon-gpr-castle-rock/news/rss.xml)
 - [Main resource site](https://recon-gpr.localwebsites.chatgpt.site)
