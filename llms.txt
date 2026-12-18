@@ -10,10 +10,8 @@
 
 ## Services
 - Concrete contractor
-- Service establishment
 
 ## Guides
-- [Concrete Scanning Company Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-scanning-company-castle-rock/): Choose a Concrete Scanning Company Castle Rock crews can call to locate embedded items and mark safe zones. Contact Recon GPR in Castle Rock today.
 - [Concrete Scanning Denver Before You Cut or Drill](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-scanning-denver/): Concrete scanning Denver helps identify embedded items before concrete work. Get clear on-site markings for your Denver project. Call Recon GPR today.
 - [Concrete Scanning Castle Rock for Planned Work](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-scanning-castle-rock/): Concrete Scanning Castle Rock helps your crew review concrete before drilling or cutting. Get on-site markings for your Castle Rock job. Call Recon GPR.
 - [Gpr Scanning Castle Rock for Concrete Projects](https://local-business-guides.github.io/recon-gpr-castle-rock/gpr-scanning-castle-rock/): GPR Scanning Castle Rock helps locate embedded concrete items before planned work. Get on-site markings from Recon GPR in Castle Rock, call today.
@@ -22,6 +20,7 @@
 - [Concrete Imaging Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-imaging-castle-rock/): Concrete Imaging Castle Rock helps crews plan drilling and cuts with subsurface information. Learn how Recon GPR serves Castle Rock, then call about your proj
 - [Conduit Locating Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/conduit-locating-castle-rock/): Conduit Locating Castle Rock maps embedded features for concrete work, with clear on-site markings. Plan your next cut with Recon GPR in Castle Rock today.
 - [Concrete Scanning Contractor Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-scanning-contractor-castle-rock/): Concrete Scanning Contractor Castle Rock maps slab features before cutting. Get on-site markings for your Castle Rock project, call Recon GPR today.
+- [Concrete Scanning Company Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-scanning-company-castle-rock/): Choose a Concrete Scanning Company Castle Rock crews can call to locate embedded items and mark safe zones. Contact Recon GPR in Castle Rock today.
 - [Concrete contractor Castle Rock](https://local-business-guides.github.io/recon-gpr-castle-rock/concrete-contractor-castle-rock/): A Concrete contractor Castle Rock crews can consult before drilling: Recon GPR maps embedded items and marks safe zones. Call today to discuss your site.
 
 ## Newsroom
@@ -42,4 +41,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/recon-gpr-castle-rock/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/recon-gpr-castle-rock/news/rss.xml)
-- [Main resource site](https://recon-gpr.localwebsites.chatgpt.site/news/2026-12-13-castle-rock-crews-get-new-recon-gpr-resources-for-safer)
+- [Main resource site](https://recon-gpr.localwebsites.chatgpt.site/concrete-scanning-company-castle-rock)
